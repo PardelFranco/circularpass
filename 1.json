@@ -1,0 +1,11 @@
+{
+  "name": "Portatil ejemplo 2",
+  "description": "Pasaporte digital CircularPass del producto",
+  "image": "https://raw.githubusercontent.com/PardelFranco/circularpass/main/portatil2.jpg",
+  "attributes": [
+    {
+      "trait_type": "Modelo",
+      "value": "Ejemplo 15"
+    }
+  ]
+}
